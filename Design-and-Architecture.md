@@ -129,7 +129,7 @@ Since the addressing scheme of the entire application is based on device MACs th
 
 Visually, these objects are represented as labelled spheres in the application. If available an IPv4 address added as a cube above the sphere - a `Figure::Address`. Pairs of line segments between these elements are used to show entries in a device’s ARP table. 
 
-![An of devices and their IPS](https://webopt.aextrac.top/imgs/device-ip-example)
+![An of devices and their IPS](https://webopt.aextrac.top/imgs/device-ip-example.png)
 
 
 Finally, broadcast traffic - traffic sent to a group as defined in the EUI-48 spec - is represented as pools. Any frame that has as a destination address defined by one of the four pools `ff`, `33`, `01` or the catch all `odd` will be represented by a `Figure::PacketLineDrawable` then by a `Figure::PoolShader` effect. 
