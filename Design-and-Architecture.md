@@ -85,7 +85,7 @@ The moment this page loads the EmscriptenApplication.js file launches and handle
 
 Finally once the application is initialized by the web browser, a request is sent to establish an encrypted websocket via the fully specified URL. 
 
-wss://webopt.aextrac.top/{token}/cyberlab/socket
+wss://webopt.aextrac.top/{token}/home-wifi/socket
 
 
 This is the path that nginx will forward to the corresponding `mux_server` described by the local URI like the one below:
@@ -99,20 +99,7 @@ The application binary while relatively small (2.1 MB) provides the entire user 
 
 The application itself is limited in size by the upper bounds of memory limits placed on browser tabs. Currently, at a rough 20MB of allocatable memory in Chromium (version 81.0.4044) about 50 devices can be rendered and monitored. Exceeding this 20MB ceiling results in the browser killing the application but this can be disabled if necessary by changing the memory limits the browser enforces.
 
-During the compilation of the software, models of networks can be embedded within the wasm binary as static layouts to be used when the application detects it running at a certain path like /cyberlab/. These layouts significantly enrich the display of complex networks. The figure below shows the layout of the Cyber Lab in Monopticon.
-
-
-
-
-
-For reference, the original diagram of my Home's Wifi net produced in the tool Visio is provided below.
-
-
-
-Finally, the next image shows the intermediate representation in the tool, draw.io, that is used to produce the final layout of monitored devices.
-
-
-
+During the compilation of the software, models of networks can be embedded within the wasm binary as static layouts to be used when the application detects it running at a certain path like /home-wifi/. These layouts significantly enrich the display of complex networks.
 
 For additional information like MAC, IP addresses and human readable names a second XML file is used.
 
